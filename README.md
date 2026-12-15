@@ -206,10 +206,5 @@ This project is developed for educational and demonstration purposes. Prediction
 
 **Shreya Hande**
 
-AI & Data Science Student
-
-GitHub: https://github.com/YOUR_USERNAME
-
----
 
 If you find this project useful, feel free to star the repository!
